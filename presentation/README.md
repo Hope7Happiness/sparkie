@@ -1,5 +1,19 @@
 # Sparkie — the presentation and project homepage
 
+## Video outro
+
+Open [outro.html](outro.html) for the ten-second, 16:9 brand outro. Sparkie appears first, followed by a letter-by-letter reveal of “voice in the room, hands on the work.” The closing card holds through the end. It uses the homepage's forest green, warm paper, amber, Arial and Georgia. The film is silent for use underneath a video's existing soundtrack.
+
+Replay, pause and fullscreen controls are available; Space pauses, R replays, and F opens fullscreen. Append ?clean=1 for a view without controls. Reduced-motion preferences show the finished card until playback is explicitly requested.
+
+The generated video is saved at ../output/sparkie-outro.mp4 (1920×1080, 30 fps, H.264); the still is ../output/sparkie-outro-poster.png. These generated files are ignored by Git. To regenerate with installed Chrome, ffmpeg and the Playwright package available to Node:
+
+```bash
+node presentation/export-outro.mjs
+```
+
+An optional first argument chooses the output directory. PLAYWRIGHT_MODULE can point to an external Playwright module when it is not installed in this repository. Export renders every frame at a fixed timestamp using the preview's renderer, so browser scheduling cannot drop video frames.
+
 Two standalone English experiences with the same forest-green, warm-paper and amber visual language:
 
 - **[index.html](index.html)** — ten interactive slides and 24 item states: motivation, competition, product evidence, architecture, limitations and outlook.

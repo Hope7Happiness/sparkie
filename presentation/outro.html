@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183b32">
+  <title>Sparkie — Film outro</title>
+  <link rel="icon" href="assets/sparkie-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="outro.css">
+  <script src="outro.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="screen" id="screen">
+      <canvas id="film" width="1920" height="1080" role="img" aria-label="Sparkie: voice in the room, hands on the work.">Sparkie: voice in the room, hands on the work.</canvas>
+    </div>
+    <nav class="controls" aria-label="Film playback">
+      <button id="replay" type="button">↺ Replay</button>
+      <button id="pause" type="button">Pause</button>
+      <span id="time" aria-hidden="true">00:00 / 00:10</span>
+      <button id="fullscreen" type="button">Fullscreen ↗</button>
+    </nav>
+    <p class="hint">Space to pause · R to replay · F for fullscreen</p>
+  </main>
+</body>
+</html>
